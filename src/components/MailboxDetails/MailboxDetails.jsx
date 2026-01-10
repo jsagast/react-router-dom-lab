@@ -10,12 +10,8 @@ const MailboxDetails = (props) => {
   return (
     <>
       <h1>Mailbox {selectedBox._id}</h1>
-      <dl>
-        <dt>Boxholder:</dt>
-        <dd>{selectedBox.boxOwner}</dd>
-        <dt>Box Size:</dt>
-        <dd>{selectedBox.boxSize}</dd>
-      </dl>
+      <p>Boxholder:{selectedBox.boxOwner}</p>
+      <p>Box Size: {selectedBox.boxSize}</p>
     </>
   );
 };

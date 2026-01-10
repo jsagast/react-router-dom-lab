@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 const NavBar = () => {
   return (
     <nav>
-      <ul>
+      <ul className="mailbox-list">
         <li>
           <Link to='/'>Home</Link>
         </li>
@@ -12,6 +12,9 @@ const NavBar = () => {
         </li>
         <li>
           <Link to='/new-mailbox'>New Mailbox</Link>
+        </li>
+        <li>
+          <Link to='/new-letter'>New Letter</Link>
         </li>
       </ul>
     </nav>

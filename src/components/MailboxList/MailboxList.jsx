@@ -4,7 +4,7 @@ const MailboxList=(props)=>{
     return(
         <>
             <h2>Mailboxes</h2>
-            <ul>
+            <ul className="mailbox-list">
                 {props.mailboxes.map((mailbox)=>(
                     <li key={mailbox._id}>
                         <Link to={`/mailboxes/${mailbox._id}`}> 

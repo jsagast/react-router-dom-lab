@@ -49,6 +49,15 @@ button {
   color: white;
 }
 
-h1, p {
+h1, h2, p, label {
   color: white;
+}
+
+.mailbox-list a {
+  color: white;
+  text-decoration: none; /* optional */
+}
+
+.mailbox-list a:hover {
+  text-decoration: underline; /* optional */
 }
